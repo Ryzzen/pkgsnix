@@ -19,6 +19,7 @@
   wchisp = pkgs.callPackage ./wchisp { };
   wlink = pkgs.callPackage ./wlink { };
   nrf-connect = pkgs.callPackage ./nrf-connect { };
+  greport = pkgs.callPackage ./greport { };
   mirage-bt = pkgs.callPackage ./mirage-bt { };
   binaryninja-free = pkgs.qt6Packages.callPackage ./binaryninja-free { };
   binaryninja-pro = pkgs.qt6Packages.callPackage ./binaryninja-pro { };
