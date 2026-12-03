@@ -30,6 +30,11 @@
   };
   stm32cubeprogrammer = pkgs.callPackage ./stm32cubeprogrammer { };
   kicad-mcp = pkgs.callPackage ./kicad-mcp { };
+
+  # `kipy`: client for KiCad 9+'s IPC API, so a script can edit the OPEN
+  # editor live instead of writing project files behind its back. See the
+  # package header for why it is built on unstable.
+  kicad-python = pkgs.callPackage ./kicad-python { };
   microscope-control = pkgs.callPackage ./microscope-control { };
 
   # Scripted-CAD python env: build123d (B-rep on OCCT) + ezdxf/trimesh for
